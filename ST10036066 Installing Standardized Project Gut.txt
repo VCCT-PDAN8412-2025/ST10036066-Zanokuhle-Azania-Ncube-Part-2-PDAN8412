@@ -1,0 +1,23 @@
+Installing Standardized Project Gutenberg Corpus using GitHub clone 
+Accessed 22 October 2025
+https://github.com/pgcorpus/gutenberg
+
+downloading argparse-1.4.0-py2.py3-none-any.whl (23 kB)
+Downloading lxml-6.0.2-cp312-cp312-win_amd64.whl (4.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 314.9 kB/s eta 0:00:00
+Downloading nltk-3.9.2-py3-none-any.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 231.5 kB/s eta 0:00:00
+Downloading numpy-2.3.4-cp312-cp312-win_amd64.whl (12.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 191.5 kB/s eta 0:00:00
+Downloading pandas-2.3.3-cp312-cp312-win_amd64.whl (11.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 169.9 kB/s eta 0:00:00
+Downloading regex-2025.10.23-cp312-cp312-win_amd64.whl (276 kB)
+Downloading tzdata-2025.2-py2.py3-none-any.whl (347 kB)
+Downloading click-8.3.0-py3-none-any.whl (107 kB)
+Downloading joblib-1.5.2-py3-none-any.whl (308 kB)
+Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+Installing collected packages: argparse, tzdata, tqdm, regex, numpy, lxml, joblib, click, pandas, nltk
+Successfully installed argparse-1.4.0 click-8.3.0 joblib-1.5.2 lxml-6.0.2 nltk-3.9.2 numpy-2.3.4 pandas-2.3.3 regex-2025.10.23 tqdm-4.67.1 tzdata-2025.2
+
+[notice] A new release of pip is available: 25.0.1 -> 25.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
